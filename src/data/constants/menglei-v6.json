@@ -1,0 +1,2246 @@
+{
+  "version": "v6",
+  "source": "MLJ_InFalsus_Mods/PotentialSystem/Assets/MengLeiConstants.json",
+  "charts": [
+    {
+      "chartId": "alamode0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.5
+    },
+    {
+      "chartId": "alamode1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "alamode2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.6
+    },
+    {
+      "chartId": "alamode3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.4
+    },
+    {
+      "chartId": "alterededge0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "alterededge1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "alterededge2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.5
+    },
+    {
+      "chartId": "alterededge3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.4
+    },
+    {
+      "chartId": "bethere0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "bethere1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "bethere2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.2
+    },
+    {
+      "chartId": "bethere3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.5
+    },
+    {
+      "chartId": "chaoticismlegacy0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "chaoticismlegacy1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.8
+    },
+    {
+      "chartId": "chaoticismlegacy2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.7
+    },
+    {
+      "chartId": "chaoticismlegacy3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.6
+    },
+    {
+      "chartId": "chronomia0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.0
+    },
+    {
+      "chartId": "chronomia1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.0
+    },
+    {
+      "chartId": "chronomia2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.2
+    },
+    {
+      "chartId": "chronomia3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.2
+    },
+    {
+      "chartId": "chronophobia0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "chronophobia1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 9,
+      "constant": 9.9
+    },
+    {
+      "chartId": "chronophobia2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 11,
+      "constant": 11.9
+    },
+    {
+      "chartId": "chronophobia3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 14,
+      "constant": 14.6
+    },
+    {
+      "chartId": "codeleviathan0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 5,
+      "constant": 5.0
+    },
+    {
+      "chartId": "codeleviathan1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 8,
+      "constant": 8.0
+    },
+    {
+      "chartId": "codeleviathan2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 11,
+      "constant": 11.8
+    },
+    {
+      "chartId": "codeleviathan3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 14,
+      "constant": 14.4
+    },
+    {
+      "chartId": "coldsea0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "coldsea1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.5
+    },
+    {
+      "chartId": "coldsea2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.7
+    },
+    {
+      "chartId": "coldsea3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.4
+    },
+    {
+      "chartId": "cryogenic0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.0
+    },
+    {
+      "chartId": "cryogenic1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "cryogenic2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.6
+    },
+    {
+      "chartId": "cryogenic3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "cyaegha0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "cyaegha1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "cyaegha2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.5
+    },
+    {
+      "chartId": "cyaegha3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.3
+    },
+    {
+      "chartId": "destroyer0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.0
+    },
+    {
+      "chartId": "destroyer1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "destroyer2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.4
+    },
+    {
+      "chartId": "destroyer3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "enigma0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "enigma1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.8
+    },
+    {
+      "chartId": "enigma2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 11,
+      "constant": 11.8
+    },
+    {
+      "chartId": "enigma3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.5
+    },
+    {
+      "chartId": "everything0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.5
+    },
+    {
+      "chartId": "everything1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "everything2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.5
+    },
+    {
+      "chartId": "everything3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "exceedmind0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "exceedmind1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "exceedmind2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.4
+    },
+    {
+      "chartId": "exceedmind3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.6
+    },
+    {
+      "chartId": "fallingshadow0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.5
+    },
+    {
+      "chartId": "fallingshadow1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "fallingshadow2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.5
+    },
+    {
+      "chartId": "fallingshadow3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.4
+    },
+    {
+      "chartId": "falsequre0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "falsequre1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "falsequre2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.5
+    },
+    {
+      "chartId": "falsequre3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.6
+    },
+    {
+      "chartId": "ffff0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "ffff1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.0
+    },
+    {
+      "chartId": "ffff2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.6
+    },
+    {
+      "chartId": "ffff3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.6
+    },
+    {
+      "chartId": "fochaos0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "fochaos1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "fochaos2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.6
+    },
+    {
+      "chartId": "fochaos3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.6
+    },
+    {
+      "chartId": "greyscalecity0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "greyscalecity1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "greyscalecity2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.5
+    },
+    {
+      "chartId": "greyscalecity3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.5
+    },
+    {
+      "chartId": "hanabi0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "hanabi1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "hanabi2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.5
+    },
+    {
+      "chartId": "hanabi3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.2
+    },
+    {
+      "chartId": "hyalouyne0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "hyalouyne1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "hyalouyne2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.4
+    },
+    {
+      "chartId": "hyalouyne3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.3
+    },
+    {
+      "chartId": "init0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "init1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "init2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.2
+    },
+    {
+      "chartId": "init3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.3
+    },
+    {
+      "chartId": "kirapico0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.0
+    },
+    {
+      "chartId": "kirapico1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "kirapico2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.7
+    },
+    {
+      "chartId": "kirapico3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.1
+    },
+    {
+      "chartId": "kiretsu0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "kiretsu1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.0
+    },
+    {
+      "chartId": "kiretsu2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "kiretsu3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.4
+    },
+    {
+      "chartId": "latentduality0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "latentduality1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.8
+    },
+    {
+      "chartId": "latentduality2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 11,
+      "constant": 11.8
+    },
+    {
+      "chartId": "latentduality3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.5
+    },
+    {
+      "chartId": "lfdy0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "lfdy1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "lfdy2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.9
+    },
+    {
+      "chartId": "lfdy3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.6
+    },
+    {
+      "chartId": "lightsout0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "lightsout1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.0
+    },
+    {
+      "chartId": "lightsout2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.5
+    },
+    {
+      "chartId": "lightsout3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "memoire0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "memoire1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.5
+    },
+    {
+      "chartId": "memoire2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 11,
+      "constant": 11.6
+    },
+    {
+      "chartId": "memoire3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.6
+    },
+    {
+      "chartId": "minerva0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "minerva1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "minerva2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.1
+    },
+    {
+      "chartId": "minerva3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.4
+    },
+    {
+      "chartId": "mirinae0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "mirinae1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "mirinae2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.3
+    },
+    {
+      "chartId": "mirinae3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "moondiver0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "moondiver1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "moondiver2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.4
+    },
+    {
+      "chartId": "moondiver3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.4
+    },
+    {
+      "chartId": "moonsliders0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "moonsliders1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "moonsliders2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "moonsliders3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.5
+    },
+    {
+      "chartId": "mydeadlysins0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.0
+    },
+    {
+      "chartId": "mydeadlysins1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "mydeadlysins2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.4
+    },
+    {
+      "chartId": "mydeadlysins3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "newvision0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.0
+    },
+    {
+      "chartId": "newvision1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.0
+    },
+    {
+      "chartId": "newvision2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.4
+    },
+    {
+      "chartId": "newvision3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.1
+    },
+    {
+      "chartId": "noctidea0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.0
+    },
+    {
+      "chartId": "noctidea1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "noctidea2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.7
+    },
+    {
+      "chartId": "noctidea3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "nowiknow0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "nowiknow1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "nowiknow2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.4
+    },
+    {
+      "chartId": "nowiknow3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.1
+    },
+    {
+      "chartId": "outerjustice0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.0
+    },
+    {
+      "chartId": "outerjustice1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "outerjustice2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.6
+    },
+    {
+      "chartId": "outerjustice3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "papillonblanc0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.0
+    },
+    {
+      "chartId": "papillonblanc1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "papillonblanc2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.5
+    },
+    {
+      "chartId": "papillonblanc3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.4
+    },
+    {
+      "chartId": "phylaxron0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "phylaxron1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 9,
+      "constant": 9.0
+    },
+    {
+      "chartId": "phylaxron2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 12,
+      "constant": 12.6
+    },
+    {
+      "chartId": "phylaxron3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 14,
+      "constant": 14.5
+    },
+    {
+      "chartId": "primevaltexture0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.0
+    },
+    {
+      "chartId": "primevaltexture1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.0
+    },
+    {
+      "chartId": "primevaltexture2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.0
+    },
+    {
+      "chartId": "primevaltexture3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.5
+    },
+    {
+      "chartId": "reconnect0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.0
+    },
+    {
+      "chartId": "reconnect1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.0
+    },
+    {
+      "chartId": "reconnect2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.3
+    },
+    {
+      "chartId": "reconnect3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.3
+    },
+    {
+      "chartId": "reflection0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.0
+    },
+    {
+      "chartId": "reflection1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.5
+    },
+    {
+      "chartId": "reflection2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.2
+    },
+    {
+      "chartId": "reflection3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.2
+    },
+    {
+      "chartId": "scarletespada0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "scarletespada1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "scarletespada2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.6
+    },
+    {
+      "chartId": "scarletespada3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.7
+    },
+    {
+      "chartId": "selfconfrontation0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "selfconfrontation1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "selfconfrontation2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.3
+    },
+    {
+      "chartId": "selfconfrontation3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "shadowsofunknown0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.0
+    },
+    {
+      "chartId": "shadowsofunknown1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.0
+    },
+    {
+      "chartId": "shadowsofunknown2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.5
+    },
+    {
+      "chartId": "shadowsofunknown3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.4
+    },
+    {
+      "chartId": "shouldhavebeen0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "shouldhavebeen1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "shouldhavebeen2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "shouldhavebeen3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.5
+    },
+    {
+      "chartId": "sinutopia0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "sinutopia1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.0
+    },
+    {
+      "chartId": "sinutopia2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.4
+    },
+    {
+      "chartId": "sinutopia3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.6
+    },
+    {
+      "chartId": "sunanokioku0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "sunanokioku1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "sunanokioku2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.3
+    },
+    {
+      "chartId": "sunanokioku3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.3
+    },
+    {
+      "chartId": "tactom0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "tactom1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 8,
+      "constant": 8.0
+    },
+    {
+      "chartId": "tactom2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 11,
+      "constant": 11.9
+    },
+    {
+      "chartId": "tactom3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 14,
+      "constant": 14.5
+    },
+    {
+      "chartId": "thingsitreasure0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "thingsitreasure1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "thingsitreasure2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.2
+    },
+    {
+      "chartId": "thingsitreasure3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.5
+    },
+    {
+      "chartId": "toccatafunebre0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "toccatafunebre1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "toccatafunebre2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.2
+    },
+    {
+      "chartId": "toccatafunebre3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.0
+    },
+    {
+      "chartId": "tokonagi0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "tokonagi1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 9,
+      "constant": 9.4
+    },
+    {
+      "chartId": "tokonagi2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 12,
+      "constant": 12.7
+    },
+    {
+      "chartId": "tokonagi3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 15,
+      "constant": 15.5
+    },
+    {
+      "chartId": "trajectoryofhope0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "trajectoryofhope1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "trajectoryofhope2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.5
+    },
+    {
+      "chartId": "trajectoryofhope3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.5
+    },
+    {
+      "chartId": "transparency0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.5
+    },
+    {
+      "chartId": "transparency1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "transparency2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.5
+    },
+    {
+      "chartId": "transparency3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.3
+    },
+    {
+      "chartId": "vesper0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.0
+    },
+    {
+      "chartId": "vesper1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "vesper2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "vesper3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.3
+    },
+    {
+      "chartId": "withtruth0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.5
+    },
+    {
+      "chartId": "withtruth1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "withtruth2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.5
+    },
+    {
+      "chartId": "withtruth3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.1
+    },
+    {
+      "chartId": "worldender0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.0
+    },
+    {
+      "chartId": "worldender1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.0
+    },
+    {
+      "chartId": "worldender2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "worldender3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.5
+    },
+    {
+      "chartId": "yggthrasir0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.0
+    },
+    {
+      "chartId": "yggthrasir1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "yggthrasir2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.4
+    },
+    {
+      "chartId": "yggthrasir3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.5
+    },
+    {
+      "chartId": "zetta0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "zetta1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "zetta2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "zetta3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.6
+    },
+    {
+      "chartId": "zfc0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "zfc1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "zfc2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "zfc3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.5
+    },
+    {
+      "chartId": "forbiddensouls0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.0
+    },
+    {
+      "chartId": "forbiddensouls1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "forbiddensouls2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.6
+    },
+    {
+      "chartId": "forbiddensouls3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.3
+    },
+    {
+      "chartId": "ghostray0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.5
+    },
+    {
+      "chartId": "ghostray1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.0
+    },
+    {
+      "chartId": "ghostray2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.0
+    },
+    {
+      "chartId": "ghostray3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.1
+    },
+    {
+      "chartId": "wonderroom0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.0
+    },
+    {
+      "chartId": "wonderroom1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "wonderroom2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.3
+    },
+    {
+      "chartId": "wonderroom3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.3
+    },
+    {
+      "chartId": "deepintothevibe0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.0
+    },
+    {
+      "chartId": "deepintothevibe1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "deepintothevibe2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "deepintothevibe3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.0
+    },
+    {
+      "chartId": "cylin0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "cylin1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.0
+    },
+    {
+      "chartId": "cylin2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.1
+    },
+    {
+      "chartId": "cylin3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.5
+    },
+    {
+      "chartId": "ordirehv0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.5
+    },
+    {
+      "chartId": "ordirehv1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "ordirehv2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.5
+    },
+    {
+      "chartId": "ordirehv3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.2
+    },
+    {
+      "chartId": "rainshower0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "rainshower1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.0
+    },
+    {
+      "chartId": "rainshower2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.4
+    },
+    {
+      "chartId": "rainshower3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.1
+    },
+    {
+      "chartId": "albedo0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.0
+    },
+    {
+      "chartId": "albedo1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "albedo2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.3
+    },
+    {
+      "chartId": "albedo3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.6
+    },
+    {
+      "chartId": "neonvision0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "neonvision1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "neonvision2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.7
+    },
+    {
+      "chartId": "neonvision3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.6
+    },
+    {
+      "chartId": "disruptorarray0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "disruptorarray1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 8,
+      "constant": 8.0
+    },
+    {
+      "chartId": "disruptorarray2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 11,
+      "constant": 11.4
+    },
+    {
+      "chartId": "disruptorarray3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 14,
+      "constant": 14.5
+    },
+    {
+      "chartId": "kuukansouzou0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "kuukansouzou1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "kuukansouzou2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "kuukansouzou3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.6
+    },
+    {
+      "chartId": "megameteor0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.0
+    },
+    {
+      "chartId": "megameteor1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.8
+    },
+    {
+      "chartId": "megameteor2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.6
+    },
+    {
+      "chartId": "megameteor3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.7
+    },
+    {
+      "chartId": "technopolis0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "technopolis1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "technopolis2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.0
+    },
+    {
+      "chartId": "technopolis3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.5
+    },
+    {
+      "chartId": "yumenohajimari0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "yumenohajimari1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.0
+    },
+    {
+      "chartId": "yumenohajimari2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.5
+    },
+    {
+      "chartId": "yumenohajimari3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 10,
+      "constant": 10.3
+    },
+    {
+      "chartId": "kuukaku0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "kuukaku1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 8,
+      "constant": 8.8
+    },
+    {
+      "chartId": "kuukaku2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 11,
+      "constant": 11.8
+    },
+    {
+      "chartId": "kuukaku3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 14,
+      "constant": 14.5
+    },
+    {
+      "chartId": "monitoring0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 1,
+      "constant": 1.5
+    },
+    {
+      "chartId": "monitoring1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "monitoring2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.8
+    },
+    {
+      "chartId": "monitoring3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.4
+    },
+    {
+      "chartId": "roki0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "roki1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.5
+    },
+    {
+      "chartId": "roki2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.7
+    },
+    {
+      "chartId": "roki3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 13,
+      "constant": 13.4
+    },
+    {
+      "chartId": "lostonesweeping0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 2,
+      "constant": 2.5
+    },
+    {
+      "chartId": "lostonesweeping1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 5,
+      "constant": 5.5
+    },
+    {
+      "chartId": "lostonesweeping2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 8,
+      "constant": 8.8
+    },
+    {
+      "chartId": "lostonesweeping3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 11,
+      "constant": 11.3
+    },
+    {
+      "chartId": "nonbreathoblige0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 3,
+      "constant": 3.5
+    },
+    {
+      "chartId": "nonbreathoblige1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 6,
+      "constant": 6.5
+    },
+    {
+      "chartId": "nonbreathoblige2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 9,
+      "constant": 9.5
+    },
+    {
+      "chartId": "nonbreathoblige3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.5
+    },
+    {
+      "chartId": "kakushicommand0",
+      "songId": "",
+      "difficulty": "minimal",
+      "level": 4,
+      "constant": 4.5
+    },
+    {
+      "chartId": "kakushicommand1",
+      "songId": "",
+      "difficulty": "evolved",
+      "level": 7,
+      "constant": 7.8
+    },
+    {
+      "chartId": "kakushicommand2",
+      "songId": "",
+      "difficulty": "ultimate",
+      "level": 10,
+      "constant": 10.3
+    },
+    {
+      "chartId": "kakushicommand3",
+      "songId": "",
+      "difficulty": "forbidden",
+      "level": 12,
+      "constant": 12.5
+    }
+  ]
+}
