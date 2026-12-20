@@ -24,6 +24,7 @@ import {
   pttColor,
 } from './core/calculator';
 import { parseSave } from './core/parser';
+import { parseNativeSaveFile } from './core/savParser';
 import {
   bundledConstantsBySource,
   CONSTANT_SOURCE_LABEL,
@@ -103,19 +104,25 @@ function App() {
 
   function importFile(file?: File) {
     if (!file) return;
+    const isSav = file.name.toLowerCase().endsWith('.sav');
     const reader = new FileReader();
     reader.onload = () => {
       try {
-        const parsed = parseSave(JSON.parse(String(reader.result)));
+        const parsed = isSav
+          ? parseNativeSaveFile(reader.result as ArrayBuffer)
+          : parseSave(JSON.parse(String(reader.result)));
         setSave(parsed);
         localStorage.setItem(STORAGE_SAVE_KEY, JSON.stringify(parsed));
-        const extra = parsed.skippedSummary ? `（已跳过 ${parsed.skippedSummary} 条旧 summary 记录）` : '';
-        setMessage(`已导入 ${parsed.bestPlays.length} 条成绩${extra}`);
+        const extra = parsed.skippedSummary
+          ? `（已跳过 ${parsed.skippedSummary} 条旧 summary 记录）`
+          : '';
+        setMessage(`已从 ${file.name} 导入 ${parsed.bestPlays.length} 条成绩${extra}`);
       } catch (e) {
         setMessage(e instanceof Error ? `导入失败：${e.message}` : '导入失败');
       }
     };
-    reader.readAsText(file);
+    if (isSav) reader.readAsArrayBuffer(file);
+    else reader.readAsText(file);
   }
 
   function clearData() {
@@ -148,9 +155,9 @@ function App() {
     if (file) importFile(file);
   }
 
-  function exportPng() {
+  async function exportPng() {
     const columns = 5;
-    const cardW = 340;
+    const cardW = 360;
     const cardH = 112;
     const gap = 14;
     const margin = 48;
@@ -165,6 +172,25 @@ function App() {
     canvas.height = height;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
+
+    // 预加载 B50 曲绘封面，单张失败不阻塞导出
+    const coverMap = new Map<string, HTMLImageElement>();
+    await Promise.all(
+      result.b50.map(
+        (p) =>
+          new Promise<void>((resolve) => {
+            if (!p.cover) return resolve();
+            const img = new Image();
+            img.crossOrigin = 'anonymous';
+            img.onload = () => {
+              coverMap.set(p.chartId, img);
+              resolve();
+            };
+            img.onerror = () => resolve();
+            img.src = p.cover;
+          }),
+      ),
+    );
 
     ctx.fillStyle = '#090d16';
     ctx.fillRect(0, 0, width, height);
@@ -229,40 +255,54 @@ function App() {
       ctx.fillStyle = accent;
       ctx.fillRect(x, y, 4, cardH);
 
+      const img = coverMap.get(p.chartId);
+      const coverSize = 88;
+      const coverX = x + 12;
+      const coverY = y + 12;
+      if (img) {
+        ctx.drawImage(img, coverX, coverY, coverSize, coverSize);
+      } else {
+        ctx.fillStyle = '#0e1623';
+        ctx.fillRect(coverX, coverY, coverSize, coverSize);
+      }
+
+      const tx = coverX + coverSize + 12;
+
       ctx.fillStyle = accent;
-      ctx.font = 'bold 13px "DM Mono", monospace';
-      ctx.fillText(`${DIFFICULTY_FULL[p.difficulty]}  ${formatConstant(p.constantValue)}`, x + 16, y + 24);
+      ctx.font = 'bold 12px "DM Mono", monospace';
+      ctx.fillText(`${DIFFICULTY_FULL[p.difficulty]}  ${formatConstant(p.constantValue)}`, tx, y + 24);
 
       ctx.textAlign = 'right';
       ctx.fillStyle = pttColor(p.ptt);
-      ctx.font = 'bold 20px "DM Mono", monospace';
-      ctx.fillText(format3(p.ptt), x + cardW - 14, y + 26);
+      ctx.font = 'bold 18px "DM Mono", monospace';
+      ctx.fillText(format3(p.ptt), x + cardW - 12, y + 25);
       ctx.textAlign = 'left';
 
       ctx.fillStyle = '#eef3ff';
-      ctx.font = 'bold 17px Manrope, Arial, sans-serif';
-      ctx.fillText(p.title.slice(0, 20), x + 16, y + 54);
+      ctx.font = 'bold 15px Manrope, Arial, sans-serif';
+      const maxTitle = p.title.length > 16 ? `${p.title.slice(0, 15)}…` : p.title;
+      ctx.fillText(maxTitle, tx, y + 52);
 
       ctx.fillStyle = '#c5cede';
-      ctx.font = 'bold 22px "DM Mono", monospace';
-      ctx.fillText(p.score.toLocaleString('en-US'), x + 16, y + 84);
+      ctx.font = 'bold 20px "DM Mono", monospace';
+      ctx.fillText(p.score.toLocaleString('en-US'), tx, y + 81);
 
       ctx.fillStyle = p.resolvedLamp === 2 ? '#77d7bd' : '#8b99b2';
-      ctx.font = '12px "DM Mono", monospace';
+      ctx.font = '11px "DM Mono", monospace';
       ctx.fillText(
         p.resultClear !== undefined
           ? COMPLETION_LABEL[p.resultClear] ?? (p.resolvedLamp === 2 ? 'CLEAR' : 'DIVE')
           : p.resolvedLamp === 2
             ? 'CLEAR'
             : 'DIVE',
-        x + 16,
-        y + 102,
+        tx,
+        y + 100,
       );
 
       ctx.textAlign = 'right';
       ctx.fillStyle = '#71809b';
-      ctx.font = 'bold 14px "DM Mono", monospace';
-      ctx.fillText(`#${i + 1}`, x + cardW - 14, y + 101);
+      ctx.font = 'bold 13px "DM Mono", monospace';
+      ctx.fillText(`#${i + 1}`, x + cardW - 12, y + 100);
       ctx.textAlign = 'left';
     });
 
@@ -348,7 +388,7 @@ function App() {
               ref={inputRef}
               hidden
               type="file"
-              accept=".json,application/json"
+              accept=".sav,.json,application/json,application/octet-stream"
               onChange={(e) => {
                 importFile(e.target.files?.[0]);
                 e.target.value = '';
@@ -592,7 +632,7 @@ function App() {
                 message={
                   result.rated.length
                     ? '当前筛选条件下没有匹配的成绩。'
-                    : '点击右上角 Import save 或直接把 savestate_ptt_v1.json 拖入页面（位于游戏原版 savestate_V3.sav 同目录）。'
+                    : '点击右上角 Import save 或直接拖入原版存档 savestate_V6.sav（兼容 V3~V6）或 savestate_ptt_v1.json。路径：%USERPROFILE%\\AppData\\LocalLow\\lowiro\\infalsus\\<SteamID64>\\release\\'
                 }
               />
             )}
@@ -601,7 +641,7 @@ function App() {
 
         <footer>
           <span>
-            IN FALSUS WEB B50 <i>v0.2.0</i>
+            IN FALSUS WEB B50 <i>v0.3.0</i>
           </span>
           <span>All calculations run client-side · No account · No upload</span>
         </footer>

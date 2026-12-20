@@ -1,1 +1,933 @@
-{"version":"0.0.0-placeholder","source":"placeholder","songs":[]}
+{
+  "version": "songlist-v1",
+  "source": "unknnownnn003/infalsus-b50",
+  "songs": [
+    {
+      "songId": "2",
+      "title": "à la mode",
+      "artist": "aran",
+      "cover": "./assets/jackets/alamode.webp",
+      "charts": {
+        "minimal": "alamode0",
+        "evolved": "alamode1",
+        "ultimate": "alamode2",
+        "forbidden": "alamode3"
+      }
+    },
+    {
+      "songId": "3",
+      "title": "Altered Edge",
+      "artist": "satella",
+      "cover": "./assets/jackets/alterededge.webp",
+      "charts": {
+        "minimal": "alterededge0",
+        "evolved": "alterededge1",
+        "ultimate": "alterededge2",
+        "forbidden": "alterededge3"
+      }
+    },
+    {
+      "songId": "5",
+      "title": "Be There",
+      "artist": "PSYQUI",
+      "cover": "./assets/jackets/bethere.webp",
+      "charts": {
+        "minimal": "bethere0",
+        "evolved": "bethere1",
+        "ultimate": "bethere2",
+        "forbidden": "bethere3"
+      }
+    },
+    {
+      "songId": "6",
+      "title": "Chaoticism Legacy",
+      "artist": "Nothing But Requiem",
+      "cover": "./assets/jackets/chaoticismlegacy.webp",
+      "charts": {
+        "minimal": "chaoticismlegacy0",
+        "evolved": "chaoticismlegacy1",
+        "ultimate": "chaoticismlegacy2",
+        "forbidden": "chaoticismlegacy3"
+      }
+    },
+    {
+      "songId": "7",
+      "title": "Chronomia",
+      "artist": "Lime",
+      "cover": "./assets/jackets/chronomia.webp",
+      "charts": {
+        "minimal": "chronomia0",
+        "evolved": "chronomia1",
+        "ultimate": "chronomia2",
+        "forbidden": "chronomia3"
+      }
+    },
+    {
+      "songId": "8",
+      "title": "Chronophobia",
+      "artist": "xi vs かねこちはる",
+      "cover": "./assets/jackets/chronophobia.webp",
+      "charts": {
+        "minimal": "chronophobia0",
+        "evolved": "chronophobia1",
+        "ultimate": "chronophobia2",
+        "forbidden": "chronophobia3"
+      }
+    },
+    {
+      "songId": "9",
+      "title": "code:Leviathan",
+      "artist": "kanone",
+      "cover": "./assets/jackets/codeleviathan.webp",
+      "charts": {
+        "minimal": "codeleviathan0",
+        "evolved": "codeleviathan1",
+        "ultimate": "codeleviathan2",
+        "forbidden": "codeleviathan3"
+      }
+    },
+    {
+      "songId": "10",
+      "title": "Cold Sea",
+      "artist": "Sakuzyo",
+      "cover": "./assets/jackets/coldsea.webp",
+      "charts": {
+        "minimal": "coldsea0",
+        "evolved": "coldsea1",
+        "ultimate": "coldsea2",
+        "forbidden": "coldsea3"
+      }
+    },
+    {
+      "songId": "11",
+      "title": "Cryogenic",
+      "artist": "Camellia ft. Petra Gurin",
+      "cover": "./assets/jackets/cryogenic.webp",
+      "charts": {
+        "minimal": "cryogenic0",
+        "evolved": "cryogenic1",
+        "ultimate": "cryogenic2",
+        "forbidden": "cryogenic3"
+      }
+    },
+    {
+      "songId": "12",
+      "title": "Cyaegha",
+      "artist": "USAO",
+      "cover": "./assets/jackets/cyaegha.webp",
+      "charts": {
+        "minimal": "cyaegha0",
+        "evolved": "cyaegha1",
+        "ultimate": "cyaegha2",
+        "forbidden": "cyaegha3"
+      }
+    },
+    {
+      "songId": "13",
+      "title": "Destr0yer",
+      "artist": "Sakuzyo feat. Nikki Simmons",
+      "cover": "./assets/jackets/destroyer.webp",
+      "charts": {
+        "minimal": "destroyer0",
+        "evolved": "destroyer1",
+        "ultimate": "destroyer2",
+        "forbidden": "destroyer3"
+      }
+    },
+    {
+      "songId": "14",
+      "title": "Enigma",
+      "artist": "sanmal",
+      "cover": "./assets/jackets/enigma.webp",
+      "charts": {
+        "minimal": "enigma0",
+        "evolved": "enigma1",
+        "ultimate": "enigma2",
+        "forbidden": "enigma3"
+      }
+    },
+    {
+      "songId": "15",
+      "title": "Everything",
+      "artist": "Avans",
+      "cover": "./assets/jackets/everything.webp",
+      "charts": {
+        "minimal": "everything0",
+        "evolved": "everything1",
+        "ultimate": "everything2",
+        "forbidden": "everything3"
+      }
+    },
+    {
+      "songId": "16",
+      "title": "EXCEED MIND LIMIT",
+      "artist": "SOUND HOLIC feat. Nana Takahashi",
+      "cover": "./assets/jackets/exceedmind.webp",
+      "charts": {
+        "minimal": "exceedmind0",
+        "evolved": "exceedmind1",
+        "ultimate": "exceedmind2",
+        "forbidden": "exceedmind3"
+      }
+    },
+    {
+      "songId": "17",
+      "title": "Falling Shadow",
+      "artist": "callasoiled",
+      "cover": "./assets/jackets/fallingshadow.webp",
+      "charts": {
+        "minimal": "fallingshadow0",
+        "evolved": "fallingshadow1",
+        "ultimate": "fallingshadow2",
+        "forbidden": "fallingshadow3"
+      }
+    },
+    {
+      "songId": "18",
+      "title": "Falsequre",
+      "artist": "Blacklolita",
+      "cover": "./assets/jackets/falsequre.webp",
+      "charts": {
+        "minimal": "falsequre0",
+        "evolved": "falsequre1",
+        "ultimate": "falsequre2",
+        "forbidden": "falsequre3"
+      }
+    },
+    {
+      "songId": "19",
+      "title": "FFFF",
+      "artist": "zts",
+      "cover": "./assets/jackets/ffff.webp",
+      "charts": {
+        "minimal": "ffff0",
+        "evolved": "ffff1",
+        "ultimate": "ffff2",
+        "forbidden": "ffff3"
+      }
+    },
+    {
+      "songId": "20",
+      "title": "F0 CHA0S",
+      "artist": "Lamanya",
+      "cover": "./assets/jackets/fochaos.webp",
+      "charts": {
+        "minimal": "fochaos0",
+        "evolved": "fochaos1",
+        "ultimate": "fochaos2",
+        "forbidden": "fochaos3"
+      }
+    },
+    {
+      "songId": "21",
+      "title": "Greyscale City",
+      "artist": "litmus*",
+      "cover": "./assets/jackets/greyscalecity.webp",
+      "charts": {
+        "minimal": "greyscalecity0",
+        "evolved": "greyscalecity1",
+        "ultimate": "greyscalecity2",
+        "forbidden": "greyscalecity3"
+      }
+    },
+    {
+      "songId": "22",
+      "title": "Hanabi",
+      "artist": "Snail's House",
+      "cover": "./assets/jackets/hanabi.webp",
+      "charts": {
+        "minimal": "hanabi0",
+        "evolved": "hanabi1",
+        "ultimate": "hanabi2",
+        "forbidden": "hanabi3"
+      }
+    },
+    {
+      "songId": "23",
+      "title": "Hyaloüyne",
+      "artist": "ak+q",
+      "cover": "./assets/jackets/hyalouyne.webp",
+      "charts": {
+        "minimal": "hyalouyne0",
+        "evolved": "hyalouyne1",
+        "ultimate": "hyalouyne2",
+        "forbidden": "hyalouyne3"
+      }
+    },
+    {
+      "songId": "24",
+      "title": "init()",
+      "artist": "kamome sano",
+      "cover": "./assets/jackets/init.webp",
+      "charts": {
+        "minimal": "init0",
+        "evolved": "init1",
+        "ultimate": "init2",
+        "forbidden": "init3"
+      }
+    },
+    {
+      "songId": "25",
+      "title": "Kirapico Riot: Kirapicorin",
+      "artist": "立秋 feat. ちょこ",
+      "cover": "./assets/jackets/kirapico.webp",
+      "charts": {
+        "minimal": "kirapico0",
+        "evolved": "kirapico1",
+        "ultimate": "kirapico2",
+        "forbidden": "kirapico3"
+      }
+    },
+    {
+      "songId": "26",
+      "title": "KIRETSU",
+      "artist": "Laur",
+      "cover": "./assets/jackets/kiretsu.webp",
+      "charts": {
+        "minimal": "kiretsu0",
+        "evolved": "kiretsu1",
+        "ultimate": "kiretsu2",
+        "forbidden": "kiretsu3"
+      }
+    },
+    {
+      "songId": "27",
+      "title": "Latent Duality",
+      "artist": "Palme",
+      "cover": "./assets/jackets/latentduality.webp",
+      "charts": {
+        "minimal": "latentduality0",
+        "evolved": "latentduality1",
+        "ultimate": "latentduality2",
+        "forbidden": "latentduality3"
+      }
+    },
+    {
+      "songId": "28",
+      "title": "Live Fast Die Young",
+      "artist": "anubasu-anubasu",
+      "cover": "./assets/jackets/lfdy.webp",
+      "charts": {
+        "minimal": "lfdy0",
+        "evolved": "lfdy1",
+        "ultimate": "lfdy2",
+        "forbidden": "lfdy3"
+      }
+    },
+    {
+      "songId": "29",
+      "title": "Lights Out",
+      "artist": "USAO",
+      "cover": "./assets/jackets/lightsout.webp",
+      "charts": {
+        "minimal": "lightsout0",
+        "evolved": "lightsout1",
+        "ultimate": "lightsout2",
+        "forbidden": "lightsout3"
+      }
+    },
+    {
+      "songId": "30",
+      "title": "Mémoire",
+      "artist": "Zekk",
+      "cover": "./assets/jackets/memoire.webp",
+      "charts": {
+        "minimal": "memoire0",
+        "evolved": "memoire1",
+        "ultimate": "memoire2",
+        "forbidden": "memoire3"
+      }
+    },
+    {
+      "songId": "31",
+      "title": "Minerva",
+      "artist": "Hylen",
+      "cover": "./assets/jackets/minerva.webp",
+      "charts": {
+        "minimal": "minerva0",
+        "evolved": "minerva1",
+        "ultimate": "minerva2",
+        "forbidden": "minerva3"
+      }
+    },
+    {
+      "songId": "32",
+      "title": "MIRINAE",
+      "artist": "TAK × Zekk",
+      "cover": "./assets/jackets/mirinae.webp",
+      "charts": {
+        "minimal": "mirinae0",
+        "evolved": "mirinae1",
+        "ultimate": "mirinae2",
+        "forbidden": "mirinae3"
+      }
+    },
+    {
+      "songId": "33",
+      "title": "M / O / O / N / D / I / V / E / R",
+      "artist": "Bitplane",
+      "cover": "./assets/jackets/moondiver.webp",
+      "charts": {
+        "minimal": "moondiver0",
+        "evolved": "moondiver1",
+        "ultimate": "moondiver2",
+        "forbidden": "moondiver3"
+      }
+    },
+    {
+      "songId": "34",
+      "title": "Moonsliders",
+      "artist": "DJ Noriken",
+      "cover": "./assets/jackets/moonsliders.webp",
+      "charts": {
+        "minimal": "moonsliders0",
+        "evolved": "moonsliders1",
+        "ultimate": "moonsliders2",
+        "forbidden": "moonsliders3"
+      }
+    },
+    {
+      "songId": "35",
+      "title": "My Deadly Sins",
+      "artist": "Sta",
+      "cover": "./assets/jackets/mydeadlysins.webp",
+      "charts": {
+        "minimal": "mydeadlysins0",
+        "evolved": "mydeadlysins1",
+        "ultimate": "mydeadlysins2",
+        "forbidden": "mydeadlysins3"
+      }
+    },
+    {
+      "songId": "36",
+      "title": "New Vision",
+      "artist": "ii/night feat. shizuki",
+      "cover": "./assets/jackets/newvision.webp",
+      "charts": {
+        "minimal": "newvision0",
+        "evolved": "newvision1",
+        "ultimate": "newvision2",
+        "forbidden": "newvision3"
+      }
+    },
+    {
+      "songId": "37",
+      "title": "Noct Idea",
+      "artist": "Juggernaut.",
+      "cover": "./assets/jackets/noctidea.webp",
+      "charts": {
+        "minimal": "noctidea0",
+        "evolved": "noctidea1",
+        "ultimate": "noctidea2",
+        "forbidden": "noctidea3"
+      }
+    },
+    {
+      "songId": "38",
+      "title": "Now I know",
+      "artist": "lapix feat. RANASOL",
+      "cover": "./assets/jackets/nowiknow.webp",
+      "charts": {
+        "minimal": "nowiknow0",
+        "evolved": "nowiknow1",
+        "ultimate": "nowiknow2",
+        "forbidden": "nowiknow3"
+      }
+    },
+    {
+      "songId": "39",
+      "title": "Outer Justice",
+      "artist": "Morrigan feat.Lily",
+      "cover": "./assets/jackets/outerjustice.webp",
+      "charts": {
+        "minimal": "outerjustice0",
+        "evolved": "outerjustice1",
+        "ultimate": "outerjustice2",
+        "forbidden": "outerjustice3"
+      }
+    },
+    {
+      "songId": "40",
+      "title": "papillon blanc",
+      "artist": "bermei.inazawa feat.乃花こより",
+      "cover": "./assets/jackets/papillonblanc.webp",
+      "charts": {
+        "minimal": "papillonblanc0",
+        "evolved": "papillonblanc1",
+        "ultimate": "papillonblanc2",
+        "forbidden": "papillonblanc3"
+      }
+    },
+    {
+      "songId": "41",
+      "title": "PhylaXron",
+      "artist": "Taishi",
+      "cover": "./assets/jackets/phylaxron.webp",
+      "charts": {
+        "minimal": "phylaxron0",
+        "evolved": "phylaxron1",
+        "ultimate": "phylaxron2",
+        "forbidden": "phylaxron3"
+      }
+    },
+    {
+      "songId": "42",
+      "title": "Primeval Texture",
+      "artist": "くるぶっこちゃん",
+      "cover": "./assets/jackets/primevaltexture.webp",
+      "charts": {
+        "minimal": "primevaltexture0",
+        "evolved": "primevaltexture1",
+        "ultimate": "primevaltexture2",
+        "forbidden": "primevaltexture3"
+      }
+    },
+    {
+      "songId": "43",
+      "title": "Reconnect",
+      "artist": "BlackY feat. Risa Yuzuki",
+      "cover": "./assets/jackets/reconnect.webp",
+      "charts": {
+        "minimal": "reconnect0",
+        "evolved": "reconnect1",
+        "ultimate": "reconnect2",
+        "forbidden": "reconnect3"
+      }
+    },
+    {
+      "songId": "44",
+      "title": "Re:Flection",
+      "artist": "t+pazolite",
+      "cover": "./assets/jackets/reflection.webp",
+      "charts": {
+        "minimal": "reflection0",
+        "evolved": "reflection1",
+        "ultimate": "reflection2",
+        "forbidden": "reflection3"
+      }
+    },
+    {
+      "songId": "45",
+      "title": "Scarlet Espada",
+      "artist": "Yooh",
+      "cover": "./assets/jackets/scarletespada.webp",
+      "charts": {
+        "minimal": "scarletespada0",
+        "evolved": "scarletespada1",
+        "ultimate": "scarletespada2",
+        "forbidden": "scarletespada3"
+      }
+    },
+    {
+      "songId": "46",
+      "title": "Self-confrontatioN",
+      "artist": "s-don",
+      "cover": "./assets/jackets/selfconfrontation.webp",
+      "charts": {
+        "minimal": "selfconfrontation0",
+        "evolved": "selfconfrontation1",
+        "ultimate": "selfconfrontation2",
+        "forbidden": "selfconfrontation3"
+      }
+    },
+    {
+      "songId": "47",
+      "title": "Shadows of Unknown",
+      "artist": "Sad Keyboard Guy feat. vally.exe",
+      "cover": "./assets/jackets/shadowsofunknown.webp",
+      "charts": {
+        "minimal": "shadowsofunknown0",
+        "evolved": "shadowsofunknown1",
+        "ultimate": "shadowsofunknown2",
+        "forbidden": "shadowsofunknown3"
+      }
+    },
+    {
+      "songId": "48",
+      "title": "should have been",
+      "artist": "Frums",
+      "cover": "./assets/jackets/shouldhavebeen.webp",
+      "charts": {
+        "minimal": "shouldhavebeen0",
+        "evolved": "shouldhavebeen1",
+        "ultimate": "shouldhavebeen2",
+        "forbidden": "shouldhavebeen3"
+      }
+    },
+    {
+      "songId": "49",
+      "title": "Sin Utopia",
+      "artist": "Kobaryo",
+      "cover": "./assets/jackets/sinutopia.webp",
+      "charts": {
+        "minimal": "sinutopia0",
+        "evolved": "sinutopia1",
+        "ultimate": "sinutopia2",
+        "forbidden": "sinutopia3"
+      }
+    },
+    {
+      "songId": "50",
+      "title": "Memories in Noise",
+      "artist": "Nyolfen",
+      "cover": "./assets/jackets/sunanokioku.webp",
+      "charts": {
+        "minimal": "sunanokioku0",
+        "evolved": "sunanokioku1",
+        "ultimate": "sunanokioku2",
+        "forbidden": "sunanokioku3"
+      }
+    },
+    {
+      "songId": "51",
+      "title": "TACTOM",
+      "artist": "onoken",
+      "cover": "./assets/jackets/tactom.webp",
+      "charts": {
+        "minimal": "tactom0",
+        "evolved": "tactom1",
+        "ultimate": "tactom2",
+        "forbidden": "tactom3"
+      }
+    },
+    {
+      "songId": "52",
+      "title": "Things I Treasure",
+      "artist": "黒沢ダイスケ feat. 濱田道子",
+      "cover": "./assets/jackets/thingsitreasure.webp",
+      "charts": {
+        "minimal": "thingsitreasure0",
+        "evolved": "thingsitreasure1",
+        "ultimate": "thingsitreasure2",
+        "forbidden": "thingsitreasure3"
+      }
+    },
+    {
+      "songId": "53",
+      "title": "Toccata Funebre",
+      "artist": "Katali",
+      "cover": "./assets/jackets/toccatafunebre.webp",
+      "charts": {
+        "minimal": "toccatafunebre0",
+        "evolved": "toccatafunebre1",
+        "ultimate": "toccatafunebre2",
+        "forbidden": "toccatafunebre3"
+      }
+    },
+    {
+      "songId": "54",
+      "title": "▓",
+      "artist": "∞",
+      "cover": "./assets/jackets/tokonagi.webp",
+      "charts": {
+        "minimal": "tokonagi0",
+        "evolved": "tokonagi1",
+        "ultimate": "tokonagi2",
+        "forbidden": "tokonagi3"
+      }
+    },
+    {
+      "songId": "55",
+      "title": "Trajectory of Hope",
+      "artist": "TAG",
+      "cover": "./assets/jackets/trajectoryofhope.webp",
+      "charts": {
+        "minimal": "trajectoryofhope0",
+        "evolved": "trajectoryofhope1",
+        "ultimate": "trajectoryofhope2",
+        "forbidden": "trajectoryofhope3"
+      }
+    },
+    {
+      "songId": "56",
+      "title": "Transparency",
+      "artist": "くるぶっこちゃん",
+      "cover": "./assets/jackets/transparency.webp",
+      "charts": {
+        "minimal": "transparency0",
+        "evolved": "transparency1",
+        "ultimate": "transparency2",
+        "forbidden": "transparency3"
+      }
+    },
+    {
+      "songId": "57",
+      "title": "Vesper",
+      "artist": "Dustvoxx",
+      "cover": "./assets/jackets/vesper.webp",
+      "charts": {
+        "minimal": "vesper0",
+        "evolved": "vesper1",
+        "ultimate": "vesper2",
+        "forbidden": "vesper3"
+      }
+    },
+    {
+      "songId": "58",
+      "title": "With Truth",
+      "artist": "ARForest feat.nayuta",
+      "cover": "./assets/jackets/withtruth.webp",
+      "charts": {
+        "minimal": "withtruth0",
+        "evolved": "withtruth1",
+        "ultimate": "withtruth2",
+        "forbidden": "withtruth3"
+      }
+    },
+    {
+      "songId": "59",
+      "title": "World Ender",
+      "artist": "sasakure.UK × TJ.hangneil",
+      "cover": "./assets/jackets/worldender.webp",
+      "charts": {
+        "minimal": "worldender0",
+        "evolved": "worldender1",
+        "ultimate": "worldender2",
+        "forbidden": "worldender3"
+      }
+    },
+    {
+      "songId": "60",
+      "title": "yggthrasir",
+      "artist": "ikaruga_nex",
+      "cover": "./assets/jackets/yggthrasir.webp",
+      "charts": {
+        "minimal": "yggthrasir0",
+        "evolved": "yggthrasir1",
+        "ultimate": "yggthrasir2",
+        "forbidden": "yggthrasir3"
+      }
+    },
+    {
+      "songId": "61",
+      "title": "Zetta",
+      "artist": "Hommarju",
+      "cover": "./assets/jackets/zetta.webp",
+      "charts": {
+        "minimal": "zetta0",
+        "evolved": "zetta1",
+        "ultimate": "zetta2",
+        "forbidden": "zetta3"
+      }
+    },
+    {
+      "songId": "62",
+      "title": "ZFC",
+      "artist": "cybermiso",
+      "cover": "./assets/jackets/zfc.webp",
+      "charts": {
+        "minimal": "zfc0",
+        "evolved": "zfc1",
+        "ultimate": "zfc2",
+        "forbidden": "zfc3"
+      }
+    },
+    {
+      "songId": "63",
+      "title": "Forbidden Souls",
+      "artist": "Nhato",
+      "cover": "./assets/jackets/forbiddensouls.webp",
+      "charts": {
+        "minimal": "forbiddensouls0",
+        "evolved": "forbiddensouls1",
+        "ultimate": "forbiddensouls2",
+        "forbidden": "forbiddensouls3"
+      }
+    },
+    {
+      "songId": "64",
+      "title": "Ghost Ray",
+      "artist": "Qlarabelle & crayvxn",
+      "cover": "./assets/jackets/ghostray.webp",
+      "charts": {
+        "minimal": "ghostray0",
+        "evolved": "ghostray1",
+        "ultimate": "ghostray2",
+        "forbidden": "ghostray3"
+      }
+    },
+    {
+      "songId": "65",
+      "title": "WonderRoom2.0",
+      "artist": "virtual Nice dog workS",
+      "cover": "./assets/jackets/wonderroom.webp",
+      "charts": {
+        "minimal": "wonderroom0",
+        "evolved": "wonderroom1",
+        "ultimate": "wonderroom2",
+        "forbidden": "wonderroom3"
+      }
+    },
+    {
+      "songId": "67",
+      "title": "Deep Into The Vibe",
+      "artist": "rejection",
+      "cover": "./assets/jackets/deepintothevibe.webp",
+      "charts": {
+        "minimal": "deepintothevibe0",
+        "evolved": "deepintothevibe1",
+        "ultimate": "deepintothevibe2",
+        "forbidden": "deepintothevibe3"
+      }
+    },
+    {
+      "songId": "68",
+      "title": "cylin",
+      "artist": "kalsoer",
+      "cover": "./assets/jackets/cylin.webp",
+      "charts": {
+        "minimal": "cylin0",
+        "evolved": "cylin1",
+        "ultimate": "cylin2",
+        "forbidden": "cylin3"
+      }
+    },
+    {
+      "songId": "69",
+      "title": "Ordirehv",
+      "artist": "Feryquitous",
+      "cover": "./assets/jackets/ordirehv.webp",
+      "charts": {
+        "minimal": "ordirehv0",
+        "evolved": "ordirehv1",
+        "ultimate": "ordirehv2",
+        "forbidden": "ordirehv3"
+      }
+    },
+    {
+      "songId": "70",
+      "title": "Rainshower",
+      "artist": "Silentroom",
+      "cover": "./assets/jackets/rainshower.webp",
+      "charts": {
+        "minimal": "rainshower0",
+        "evolved": "rainshower1",
+        "ultimate": "rainshower2",
+        "forbidden": "rainshower3"
+      }
+    },
+    {
+      "songId": "72",
+      "title": "Albedo",
+      "artist": "void (Mournfinale)",
+      "cover": "./assets/jackets/albedo.webp",
+      "charts": {
+        "minimal": "albedo0",
+        "evolved": "albedo1",
+        "ultimate": "albedo2",
+        "forbidden": "albedo3"
+      }
+    },
+    {
+      "songId": "73",
+      "title": "NEONViSION",
+      "artist": "REDALiCE",
+      "cover": "./assets/jackets/neonvision.webp",
+      "charts": {
+        "minimal": "neonvision0",
+        "evolved": "neonvision1",
+        "ultimate": "neonvision2",
+        "forbidden": "neonvision3"
+      }
+    },
+    {
+      "songId": "74",
+      "title": "Albedo",
+      "artist": "void (Mournfinale)",
+      "cover": "./assets/jackets/tutorialevolong.webp",
+      "charts": {
+        "evolved": "tutorialevolong1"
+      }
+    },
+    {
+      "songId": "75",
+      "title": "Albedo",
+      "artist": "void (Mournfinale)",
+      "cover": "./assets/jackets/tutorialevoshort.webp",
+      "charts": {
+        "evolved": "tutorialevoshort1"
+      }
+    },
+    {
+      "songId": "76",
+      "title": "Albedo",
+      "artist": "void (Mournfinale)",
+      "cover": "./assets/jackets/tutorialmin.webp",
+      "charts": {
+        "minimal": "tutorialmin0"
+      }
+    },
+    {
+      "songId": "82",
+      "title": "Hollow",
+      "artist": "Camellia feat. ナノ",
+      "cover": "./assets/jackets/kuukaku.webp",
+      "charts": {
+        "minimal": "kuukaku0",
+        "evolved": "kuukaku1",
+        "ultimate": "kuukaku2",
+        "forbidden": "kuukaku3"
+      }
+    },
+    {
+      "songId": "84",
+      "title": "Monitoring",
+      "artist": "DECO*27",
+      "cover": "./assets/jackets/monitoring.webp",
+      "charts": {
+        "minimal": "monitoring0",
+        "evolved": "monitoring1",
+        "ultimate": "monitoring2",
+        "forbidden": "monitoring3"
+      }
+    },
+    {
+      "songId": "86",
+      "title": "Roki",
+      "artist": "mikitoP",
+      "cover": "./assets/jackets/roki.webp",
+      "charts": {
+        "minimal": "roki0",
+        "evolved": "roki1",
+        "ultimate": "roki2",
+        "forbidden": "roki3"
+      }
+    },
+    {
+      "songId": "87",
+      "title": "Lost One's Weeping",
+      "artist": "Neru",
+      "cover": "./assets/jackets/lostonesweeping.webp",
+      "charts": {
+        "minimal": "lostonesweeping0",
+        "evolved": "lostonesweeping1",
+        "ultimate": "lostonesweeping2",
+        "forbidden": "lostonesweeping3"
+      }
+    },
+    {
+      "songId": "88",
+      "title": "Non-breath oblige",
+      "artist": "PinocchioP",
+      "cover": "./assets/jackets/nonbreathoblige.webp",
+      "charts": {
+        "minimal": "nonbreathoblige0",
+        "evolved": "nonbreathoblige1",
+        "ultimate": "nonbreathoblige2",
+        "forbidden": "nonbreathoblige3"
+      }
+    },
+    {
+      "songId": "89",
+      "title": "Apparently there's a cheat code to happiness",
+      "artist": "UtataP",
+      "cover": "./assets/jackets/kakushicommand.webp",
+      "charts": {
+        "minimal": "kakushicommand0",
+        "evolved": "kakushicommand1",
+        "ultimate": "kakushicommand2",
+        "forbidden": "kakushicommand3"
+      }
+    }
+  ]
+}
