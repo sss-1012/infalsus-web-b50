@@ -21,7 +21,11 @@ import {
   format3,
   formatConstant,
   MAXIMUM_PERFORMANCE,
+  PTT_TIER_INFO,
   pttColor,
+  pttTierInfo,
+  pttTierLabel,
+  scoreGrade,
 } from './core/calculator';
 import { parseSave } from './core/parser';
 import { parseNativeSaveFile } from './core/savParser';
@@ -90,7 +94,7 @@ function App() {
         source,
         activeConstants,
         songs,
-        source === 'anxiaoli' ? bundledConstantsBySource.official : undefined,
+        bundledConstantsBySource.official,
       ),
     [save, source, activeConstants],
   );
@@ -180,8 +184,15 @@ function App() {
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    // 预加载 B50 曲绘封面，单张失败不阻塞导出
+    // 预加载当前档位徽章与 B50 曲绘封面，单张失败不阻塞导出
     const coverMap = new Map<string, HTMLImageElement>();
+    const badgeImg = await new Promise<HTMLImageElement | null>((resolve) => {
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.onload = () => resolve(img);
+      img.onerror = () => resolve(null);
+      img.src = heroTier.badge;
+    });
     await Promise.all(
       result.b50.map(
         (p) =>
@@ -205,17 +216,37 @@ function App() {
     ctx.fillStyle = '#0f1624';
     ctx.fillRect(0, 0, width, 186);
 
+    let textLeft = margin;
+    if (badgeImg) {
+      const bSize = 136;
+      const bx = margin;
+      const by = 25;
+      ctx.drawImage(badgeImg, bx, by, bSize, bSize);
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = '#1e1624';
+      ctx.lineWidth = 4;
+      ctx.font = 'bold 28px "DM Mono", monospace';
+      const pttStr = format3(result.ptt);
+      ctx.strokeText(pttStr, bx + bSize / 2, by + bSize / 2 + 10);
+      ctx.fillText(pttStr, bx + bSize / 2, by + bSize / 2 + 10);
+      ctx.textAlign = 'left';
+      textLeft = margin + bSize + 24;
+    }
+
     ctx.fillStyle = '#8b99b2';
     ctx.font = 'bold 18px "DM Mono", monospace';
-    ctx.fillText('IN FALSUS / PLAYER BESTS · B50', margin, 48);
+    ctx.fillText('IN FALSUS / PLAYER BESTS · B50', textLeft, 48);
 
     ctx.fillStyle = '#eef3ff';
     ctx.font = 'bold 34px Manrope, Arial, sans-serif';
-    ctx.fillText(nickname || 'PLAYER', margin, 96);
+    ctx.fillText(nickname || 'PLAYER', textLeft, 96);
 
-    ctx.fillStyle = pttColor(result.ptt);
-    ctx.font = 'bold 62px "DM Mono", monospace';
-    ctx.fillText(format3(result.ptt), margin, 160);
+    ctx.fillStyle = heroTier.color;
+    ctx.font = 'bold 54px "DM Mono", monospace';
+    ctx.fillText(format3(result.ptt), textLeft, 158);
+    ctx.font = 'bold 20px Manrope, Arial, sans-serif';
+    ctx.fillText(pttTierLabel(heroTier), textLeft + 240, 149);
 
     ctx.textAlign = 'right';
     ctx.fillStyle = '#77d7bd';
@@ -275,9 +306,12 @@ function App() {
 
       const tx = coverX + coverSize + 12;
 
+      const levelTag = p.officialLevel !== undefined ? `Lv.${p.officialLevel} ` : '';
+      const grade = scoreGrade(p.score);
+
       ctx.fillStyle = accent;
       ctx.font = 'bold 12px "DM Mono", monospace';
-      ctx.fillText(`${DIFFICULTY_FULL[p.difficulty]}  ${formatConstant(p.constantValue)}`, tx, y + 24);
+      ctx.fillText(`${DIFFICULTY_FULL[p.difficulty]} ${levelTag}· ${formatConstant(p.constantValue)}`, tx, y + 24);
 
       ctx.textAlign = 'right';
       ctx.fillStyle = pttColor(p.ptt);
@@ -291,8 +325,13 @@ function App() {
       ctx.fillText(maxTitle, tx, y + 52);
 
       ctx.fillStyle = '#c5cede';
-      ctx.font = 'bold 20px "DM Mono", monospace';
+      ctx.font = 'bold 19px "DM Mono", monospace';
       ctx.fillText(p.score.toLocaleString('en-US'), tx, y + 81);
+      ctx.textAlign = 'right';
+      ctx.fillStyle = grade.color;
+      ctx.font = 'bold 16px "DM Mono", monospace';
+      ctx.fillText(grade.label, x + cardW - 12, y + 80);
+      ctx.textAlign = 'left';
 
       ctx.fillStyle = p.resolvedLamp === 2 ? '#77d7bd' : '#8b99b2';
       ctx.font = '11px "DM Mono", monospace';
@@ -334,7 +373,9 @@ function App() {
     .sort((a, b) => b.gain - a.gain)
     .slice(0, 15);
 
-  const heroPttColor = pttColor(result.ptt);
+  const heroTier = pttTierInfo(result.ptt);
+  const nextTier = PTT_TIER_INFO[heroTier.tier + 1];
+  const heroPttColor = heroTier.color;
 
   return (
     <main
@@ -416,25 +457,53 @@ function App() {
               <span>PLAYER POTENTIAL</span>
               <span className="live-dot">● LOCAL</span>
             </div>
-            <input
-              className="nickname"
-              value={nickname}
-              onChange={(e) => {
-                setNickname(e.target.value);
-                localStorage.setItem(STORAGE_NAME_KEY, e.target.value);
-              }}
-              aria-label="Player nickname"
-            />
-            <div className="ptt-value" style={{ color: heroPttColor }}>
-              {format3(result.ptt)}
-            </div>
-            <div className="ptt-foot">
-              <span>{CONSTANT_SOURCE_LABEL[source]}</span>
-              <span className="divider-v" />
-              <span>
-                {result.rated.length} charts matched
-                {result.unmatched > 0 ? ` · ${result.unmatched} unmatched` : ''}
-              </span>
+            <div className="ptt-hero-row">
+              <div className="ptt-badge-wrap" title={`${pttTierLabel(heroTier)}（${heroTier.min.toFixed(1)}+）`}>
+                <img className="ptt-badge-img" src={heroTier.badge} alt={pttTierLabel(heroTier)} />
+                <span className="ptt-badge-num">{format3(result.ptt)}</span>
+              </div>
+              <div className="ptt-hero-meta">
+                <input
+                  className="nickname"
+                  value={nickname}
+                  onChange={(e) => {
+                    setNickname(e.target.value);
+                    localStorage.setItem(STORAGE_NAME_KEY, e.target.value);
+                  }}
+                  aria-label="Player nickname"
+                />
+                <div className="ptt-value-line">
+                  <div className="ptt-value" style={{ color: heroPttColor }}>
+                    {format3(result.ptt)}
+                  </div>
+                  <span
+                    className="tier-pill"
+                    style={{
+                      color: heroPttColor,
+                      borderColor: `${heroPttColor}66`,
+                      background: `${heroPttColor}18`,
+                    }}
+                  >
+                    {pttTierLabel(heroTier)}
+                  </span>
+                </div>
+                <div className="ptt-foot">
+                  <span>{CONSTANT_SOURCE_LABEL[source]}</span>
+                  <span className="divider-v" />
+                  <span>
+                    {result.rated.length} charts matched
+                    {result.unmatched > 0 ? ` · ${result.unmatched} unmatched` : ''}
+                  </span>
+                  {nextTier && result.ptt > 0 && (
+                    <>
+                      <span className="divider-v" />
+                      <span>
+                        距 {pttTierLabel(nextTier)} +{format3(Math.max(0, nextTier.min - result.rawPtt))}
+                      </span>
+                    </>
+                  )}
+                </div>
+              </div>
             </div>
             <div className="progress-line">
               <i
@@ -572,65 +641,77 @@ function App() {
                     <tr>
                       <th>#</th>
                       <th>TRACK</th>
-                      <th>DIFFICULTY</th>
+                      <th>DIFF / LV</th>
                       <th>CONSTANT</th>
-                      <th>SCORE</th>
+                      <th>SCORE / GRADE</th>
                       <th>PTT</th>
                       <th>CLEAR</th>
                     </tr>
                   </thead>
                   <tbody>
-                    {visible.map((p, i) => (
-                      <tr key={`${p.songId}:${p.difficulty}:${p.chartId}`}>
-                        <td className="muted">{String(i + 1).padStart(2, '0')}</td>
-                        <td>
-                          <div className="track">
-                            <div
-                              className="cover"
+                    {visible.map((p, i) => {
+                      const grade = scoreGrade(p.score);
+                      return (
+                        <tr key={`${p.songId}:${p.difficulty}:${p.chartId}`}>
+                          <td className="muted">{String(i + 1).padStart(2, '0')}</td>
+                          <td>
+                            <div className="track">
+                              <div
+                                className="cover"
+                                style={{
+                                  background: p.cover
+                                    ? `url(${p.cover}) center/cover`
+                                    : 'linear-gradient(135deg,#273451,#111827)',
+                                }}
+                              >
+                                {!p.cover && 'IF'}
+                              </div>
+                              <div>
+                                <b>{p.title}</b>
+                                <small>{p.artist}</small>
+                              </div>
+                            </div>
+                          </td>
+                          <td>
+                            <span
+                              className="difficulty"
                               style={{
-                                background: p.cover
-                                  ? `url(${p.cover}) center/cover`
-                                  : 'linear-gradient(135deg,#273451,#111827)',
+                                color: DIFFICULTY_COLOR[p.difficulty],
+                                borderColor: `${DIFFICULTY_COLOR[p.difficulty]}55`,
                               }}
                             >
-                              {!p.cover && 'IF'}
-                            </div>
-                            <div>
-                              <b>{p.title}</b>
-                              <small>{p.artist}</small>
-                            </div>
-                          </div>
-                        </td>
-                        <td>
-                          <span
-                            className="difficulty"
-                            style={{
-                              color: DIFFICULTY_COLOR[p.difficulty],
-                              borderColor: `${DIFFICULTY_COLOR[p.difficulty]}55`,
-                            }}
-                          >
-                            {DIFFICULTY_LABEL[p.difficulty]}
-                          </span>
-                        </td>
-                        <td>{formatConstant(p.constantValue)}</td>
-                        <td className="score">{p.score.toLocaleString('en-US')}</td>
-                        <td className="ptt-cell" style={{ color: pttColor(p.ptt) }}>
-                          {format3(p.ptt)}
-                        </td>
-                        <td>
-                          <span
-                            className={p.resolvedLamp === 2 ? 'clear-tag' : 'clear-tag failed'}
-                          >
-                            {p.resultClear !== undefined
-                              ? COMPLETION_LABEL[p.resultClear] ??
-                                (p.resolvedLamp === 2 ? 'CLEAR' : 'DIVE')
-                              : p.resolvedLamp === 2
-                                ? 'CLEARED'
-                                : 'PLAYED'}
-                          </span>
-                        </td>
-                      </tr>
-                    ))}
+                              {DIFFICULTY_LABEL[p.difficulty]}
+                              {p.officialLevel !== undefined ? ` ${p.officialLevel}` : ''}
+                            </span>
+                          </td>
+                          <td>{formatConstant(p.constantValue)}</td>
+                          <td className="score">
+                            <span>{p.score.toLocaleString('en-US')}</span>
+                            <span
+                              className="grade-pill"
+                              style={{ color: grade.color, borderColor: `${grade.color}55` }}
+                            >
+                              {grade.label}
+                            </span>
+                          </td>
+                          <td className="ptt-cell" style={{ color: pttColor(p.ptt) }}>
+                            {format3(p.ptt)}
+                          </td>
+                          <td>
+                            <span
+                              className={p.resolvedLamp === 2 ? 'clear-tag' : 'clear-tag failed'}
+                            >
+                              {p.resultClear !== undefined
+                                ? COMPLETION_LABEL[p.resultClear] ??
+                                  (p.resolvedLamp === 2 ? 'CLEAR' : 'DIVE')
+                                : p.resolvedLamp === 2
+                                  ? 'CLEARED'
+                                  : 'PLAYED'}
+                            </span>
+                          </td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
@@ -648,7 +729,7 @@ function App() {
 
         <footer>
           <span>
-            IN FALSUS WEB B50 <i>v0.4.0 · 1.5.0b</i>
+            IN FALSUS WEB B50 <i>v0.5.0 · 1.5.0b</i>
           </span>
           <span>All calculations run client-side · No account · No upload</span>
         </footer>

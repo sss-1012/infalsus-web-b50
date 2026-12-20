@@ -28,28 +28,54 @@ export const COMPLETION_LABEL: Record<number, string> = {
 };
 
 export const MAXIMUM_PERFORMANCE = 2.2;
-const PTT_TIER_THRESHOLDS = [0, 4, 8, 11, 12, 13, 13.5, 14];
-const PTT_TIER_COLORS = [
-  '#86dbe8',
-  '#91dda8',
-  '#c5b7ec',
-  '#bc94eb',
-  '#f28c98',
-  '#f3b5da',
-  '#f39fcf',
-  '#ff88bc',
+export interface PttTierInfo {
+  tier: number;
+  min: number;
+  name: string;
+  stars: number;
+  color: string;
+  badge: string;
+}
+
+export const PTT_TIER_INFO: PttTierInfo[] = [
+  { tier: 0, min: 0, name: '青框', stars: 0, color: '#86dbe8', badge: './assets/badges/rating_0.png' },
+  { tier: 1, min: 4, name: '绿框', stars: 0, color: '#91dda8', badge: './assets/badges/rating_1.png' },
+  { tier: 2, min: 8, name: '浅紫框', stars: 0, color: '#c5b7ec', badge: './assets/badges/rating_2.png' },
+  { tier: 3, min: 11, name: '紫框', stars: 0, color: '#bc94eb', badge: './assets/badges/rating_3.png' },
+  { tier: 4, min: 12, name: '红框', stars: 0, color: '#f28c98', badge: './assets/badges/rating_4.png' },
+  { tier: 5, min: 13, name: '粉框', stars: 1, color: '#f3b5da', badge: './assets/badges/rating_5.png' },
+  { tier: 6, min: 13.5, name: '粉框', stars: 2, color: '#f39fcf', badge: './assets/badges/rating_6.png' },
+  { tier: 7, min: 14, name: '玫红框', stars: 3, color: '#ff88bc', badge: './assets/badges/rating_7.png' },
 ];
 
 export function pttTier(value: number): number {
   let tier = 0;
-  for (let i = 1; i < PTT_TIER_THRESHOLDS.length; i += 1) {
-    if (value >= PTT_TIER_THRESHOLDS[i]) tier = i;
+  for (let i = 1; i < PTT_TIER_INFO.length; i += 1) {
+    if (value >= PTT_TIER_INFO[i]!.min) tier = i;
   }
   return tier;
 }
 
+export function pttTierInfo(value: number): PttTierInfo {
+  return PTT_TIER_INFO[pttTier(value)] ?? PTT_TIER_INFO[0]!;
+}
+
+export function pttTierLabel(info: PttTierInfo): string {
+  return info.stars > 0 ? `${info.name} · ${'★'.repeat(info.stars)}` : `${info.name} · 无星`;
+}
+
 export function pttColor(value: number): string {
-  return PTT_TIER_COLORS[pttTier(value)] ?? '#c9c2d4';
+  return pttTierInfo(value).color;
+}
+
+export function scoreGrade(score: number): { label: string; color: string } {
+  if (score >= 99_000_000) return { label: 'EX+', color: '#ff88bc' };
+  if (score >= 98_000_000) return { label: 'EX', color: '#f3b5da' };
+  if (score >= 95_000_000) return { label: 'AA', color: '#be9cff' };
+  if (score >= 92_000_000) return { label: 'A', color: '#86dbe8' };
+  if (score >= 89_000_000) return { label: 'B', color: '#91dda8' };
+  if (score >= 86_000_000) return { label: 'C', color: '#f1c76a' };
+  return { label: 'D', color: '#9aa4b8' };
 }
 
 /**
@@ -150,6 +176,10 @@ export function calculate(
     .flatMap((p) => {
       const c = resolveConstant(p, source, constants, officialFallback);
       if (c === undefined || !Number.isFinite(c) || c < 0) return [];
+      const officialEntry = officialFallback?.find(
+        (o) =>
+          o.chartId === p.chartId || (o.songId === p.songId && o.difficulty === p.difficulty),
+      );
       const lamp = resolveLamp(p);
       const perf = performance(p.score, lamp);
       const song = songMap.get(p.songId);
@@ -158,6 +188,7 @@ export function calculate(
           ...p,
           resolvedLamp: lamp,
           constantValue: c,
+          officialLevel: officialEntry?.level ?? (source === 'official' ? Math.floor(c) : undefined),
           title: song?.title ?? p.chartId,
           artist: song?.artist ?? `Song #${p.songId}`,
           cover: song?.cover,

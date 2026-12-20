@@ -34,6 +34,7 @@ export interface RatedPlay extends BestPlay {
   title: string;
   artist: string;
   cover?: string;
+  officialLevel?: number;
   rating: number;
   performance: number;
   ptt: number;
