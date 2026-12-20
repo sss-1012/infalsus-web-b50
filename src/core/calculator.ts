@@ -96,12 +96,21 @@ export function resolveConstant(
   play: BestPlay,
   source: ConstantSource,
   constants: ChartConstant[],
+  officialFallback?: ChartConstant[],
 ): number | undefined {
   const found =
     source === 'anxiaoli'
       ? constants.find((c) => c.songId === play.songId && c.difficulty === play.difficulty)
       : constants.find((c) => c.chartId === play.chartId);
   if (found) return found.constant;
+  if (officialFallback) {
+    const off = officialFallback.find(
+      (c) =>
+        c.chartId === play.chartId ||
+        (c.songId === play.songId && c.difficulty === play.difficulty),
+    );
+    if (off) return off.constant;
+  }
   if (source === 'official' && play.constant !== undefined && Number.isFinite(play.constant)) {
     return Math.floor(play.constant);
   }
@@ -125,6 +134,7 @@ export function calculate(
   source: ConstantSource,
   constants: ChartConstant[],
   songs: SongMeta[],
+  officialFallback?: ChartConstant[],
 ) {
   const songMap = new Map(songs.map((s) => [s.songId, s]));
   const bestByChart = new Map<string, BestPlay>();
@@ -138,7 +148,7 @@ export function calculate(
 
   const rated: RatedPlay[] = [...bestByChart.values()]
     .flatMap((p) => {
-      const c = resolveConstant(p, source, constants);
+      const c = resolveConstant(p, source, constants, officialFallback);
       if (c === undefined || !Number.isFinite(c) || c < 0) return [];
       const lamp = resolveLamp(p);
       const perf = performance(p.score, lamp);
@@ -170,10 +180,22 @@ export function calculate(
   const sum = (xs: { ptt: number }[]) => xs.reduce((a, p) => a + p.ptt, 0);
   const ptt = (sum(b50) + sum(b10)) / 60;
 
-  // 与 ChartCatalog.Maximum 一致：按当前定数表中全部可用谱面的 C + 2.2 计算理论上限
-  const maxPool = constants
-    .filter((c) => Number.isFinite(c.constant) && c.constant >= 0)
-    .map((c) => c.constant + MAXIMUM_PERFORMANCE)
+  // 按当前定数表（缺项回退官方等级）全部可用谱面的 C + 2.2 计算理论上限
+  const maxByKey = new Map<string, number>();
+  if (officialFallback) {
+    for (const c of officialFallback) {
+      if (Number.isFinite(c.constant) && c.constant >= 0) {
+        maxByKey.set(`${c.songId}:${c.difficulty}`, c.constant);
+      }
+    }
+  }
+  for (const c of constants) {
+    if (Number.isFinite(c.constant) && c.constant >= 0) {
+      maxByKey.set(`${c.songId}:${c.difficulty}`, c.constant);
+    }
+  }
+  const maxPool = [...maxByKey.values()]
+    .map((c) => c + MAXIMUM_PERFORMANCE)
     .sort((a, b) => b - a);
   const max50 = maxPool.slice(0, 50);
   const max10 = maxPool.slice(0, 10);
@@ -189,7 +211,7 @@ export function calculate(
     b50Avg: sum(b50) / 50,
     b10Avg: sum(b10) / 10,
     theoreticalMax: truncate3(theoreticalMax),
-    catalogCount: constants.length,
+    catalogCount: maxByKey.size,
     unmatched: bestByChart.size - rated.length,
   };
 }

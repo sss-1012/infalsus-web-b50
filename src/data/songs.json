@@ -1,6 +1,6 @@
 {
-  "version": "songlist-v1",
-  "source": "unknnownnn003/infalsus-b50",
+  "version": "songlist-1.5.0b",
+  "source": "In Falsus 1.5.0b SongData + infalsus-b50 jackets",
   "songs": [
     {
       "songId": "2",
@@ -65,7 +65,7 @@
     {
       "songId": "8",
       "title": "Chronophobia",
-      "artist": "xi vs かねこちはる",
+      "artist": "xivskanekochiharu",
       "cover": "./assets/jackets/chronophobia.webp",
       "charts": {
         "minimal": "chronophobia0",
@@ -196,7 +196,7 @@
     },
     {
       "songId": "19",
-      "title": "FFFF",
+      "title": "FFFF (Feel Fall For False)",
       "artist": "zts",
       "cover": "./assets/jackets/ffff.webp",
       "charts": {
@@ -268,8 +268,8 @@
     },
     {
       "songId": "25",
-      "title": "Kirapico Riot: Kirapicorin",
-      "artist": "立秋 feat. ちょこ",
+      "title": "キラピコ繚乱キラピコリン",
+      "artist": "rishufeatchoco",
       "cover": "./assets/jackets/kirapico.webp",
       "charts": {
         "minimal": "kirapico0",
@@ -280,7 +280,7 @@
     },
     {
       "songId": "26",
-      "title": "KIRETSU",
+      "title": "綺劣",
       "artist": "Laur",
       "cover": "./assets/jackets/kiretsu.webp",
       "charts": {
@@ -449,7 +449,7 @@
     {
       "songId": "40",
       "title": "papillon blanc",
-      "artist": "bermei.inazawa feat.乃花こより",
+      "artist": "bermeiinazawafeatnohanakoyori",
       "cover": "./assets/jackets/papillonblanc.webp",
       "charts": {
         "minimal": "papillonblanc0",
@@ -473,7 +473,7 @@
     {
       "songId": "42",
       "title": "Primeval Texture",
-      "artist": "くるぶっこちゃん",
+      "artist": "kurubukkochan",
       "cover": "./assets/jackets/primevaltexture.webp",
       "charts": {
         "minimal": "primevaltexture0",
@@ -568,7 +568,7 @@
     },
     {
       "songId": "50",
-      "title": "Memories in Noise",
+      "title": "砂の記憶",
       "artist": "Nyolfen",
       "cover": "./assets/jackets/sunanokioku.webp",
       "charts": {
@@ -593,7 +593,7 @@
     {
       "songId": "52",
       "title": "Things I Treasure",
-      "artist": "黒沢ダイスケ feat. 濱田道子",
+      "artist": "kurosawadaisukefeathamadamichiko",
       "cover": "./assets/jackets/thingsitreasure.webp",
       "charts": {
         "minimal": "thingsitreasure0",
@@ -641,7 +641,7 @@
     {
       "songId": "56",
       "title": "Transparency",
-      "artist": "くるぶっこちゃん",
+      "artist": "kurubukkochan",
       "cover": "./assets/jackets/transparency.webp",
       "charts": {
         "minimal": "transparency0",
@@ -676,7 +676,7 @@
     },
     {
       "songId": "59",
-      "title": "World Ender",
+      "title": "魔王",
       "artist": "sasakure.UK × TJ.hangneil",
       "cover": "./assets/jackets/worldender.webp",
       "charts": {
@@ -796,7 +796,7 @@
     },
     {
       "songId": "70",
-      "title": "Rainshower",
+      "title": "驟雨の狭間",
       "artist": "Silentroom",
       "cover": "./assets/jackets/rainshower.webp",
       "charts": {
@@ -831,36 +831,69 @@
       }
     },
     {
-      "songId": "74",
-      "title": "Albedo",
-      "artist": "void (Mournfinale)",
-      "cover": "./assets/jackets/tutorialevolong.webp",
+      "songId": "77",
+      "title": "Disruptor Array",
+      "artist": "Akira Complex vs kiraku",
+      "cover": null,
       "charts": {
-        "evolved": "tutorialevolong1"
+        "minimal": "disruptorarray0",
+        "evolved": "disruptorarray1",
+        "ultimate": "disruptorarray2",
+        "forbidden": "disruptorarray3"
       }
     },
     {
-      "songId": "75",
-      "title": "Albedo",
-      "artist": "void (Mournfinale)",
-      "cover": "./assets/jackets/tutorialevoshort.webp",
+      "songId": "78",
+      "title": "空間創造理論",
+      "artist": "Sound piercer",
+      "cover": null,
       "charts": {
-        "evolved": "tutorialevoshort1"
+        "minimal": "kuukansouzou0",
+        "evolved": "kuukansouzou1",
+        "ultimate": "kuukansouzou2",
+        "forbidden": "kuukansouzou3"
       }
     },
     {
-      "songId": "76",
-      "title": "Albedo",
-      "artist": "void (Mournfinale)",
-      "cover": "./assets/jackets/tutorialmin.webp",
+      "songId": "79",
+      "title": "Megameteor",
+      "artist": "削除",
+      "cover": null,
       "charts": {
-        "minimal": "tutorialmin0"
+        "minimal": "megameteor0",
+        "evolved": "megameteor1",
+        "ultimate": "megameteor2",
+        "forbidden": "megameteor3"
+      }
+    },
+    {
+      "songId": "80",
+      "title": "TECHNOPOLIS 2085",
+      "artist": "PRASTIK DANCEFLOOR",
+      "cover": null,
+      "charts": {
+        "minimal": "technopolis0",
+        "evolved": "technopolis1",
+        "ultimate": "technopolis2",
+        "forbidden": "technopolis3"
+      }
+    },
+    {
+      "songId": "81",
+      "title": "Yume no hajimari",
+      "artist": "Virtual Cat",
+      "cover": null,
+      "charts": {
+        "minimal": "yumenohajimari0",
+        "evolved": "yumenohajimari1",
+        "ultimate": "yumenohajimari2",
+        "forbidden": "yumenohajimari3"
       }
     },
     {
       "songId": "82",
-      "title": "Hollow",
-      "artist": "Camellia feat. ナノ",
+      "title": "空殻",
+      "artist": "cameliafeatnano",
       "cover": "./assets/jackets/kuukaku.webp",
       "charts": {
         "minimal": "kuukaku0",
@@ -871,7 +904,7 @@
     },
     {
       "songId": "84",
-      "title": "Monitoring",
+      "title": "モニタリング",
       "artist": "DECO*27",
       "cover": "./assets/jackets/monitoring.webp",
       "charts": {
@@ -883,8 +916,8 @@
     },
     {
       "songId": "86",
-      "title": "Roki",
-      "artist": "mikitoP",
+      "title": "ロキ",
+      "artist": "みきとP",
       "cover": "./assets/jackets/roki.webp",
       "charts": {
         "minimal": "roki0",
@@ -895,7 +928,7 @@
     },
     {
       "songId": "87",
-      "title": "Lost One's Weeping",
+      "title": "ロストワンの号哭",
       "artist": "Neru",
       "cover": "./assets/jackets/lostonesweeping.webp",
       "charts": {
@@ -907,8 +940,8 @@
     },
     {
       "songId": "88",
-      "title": "Non-breath oblige",
-      "artist": "PinocchioP",
+      "title": "ノンブレス・オブリージュ",
+      "artist": "ピノキオピー",
       "cover": "./assets/jackets/nonbreathoblige.webp",
       "charts": {
         "minimal": "nonbreathoblige0",
@@ -919,14 +952,110 @@
     },
     {
       "songId": "89",
-      "title": "Apparently there's a cheat code to happiness",
-      "artist": "UtataP",
+      "title": "幸せになれる隠しコマンドがあるらしい",
+      "artist": "うたたP",
       "cover": "./assets/jackets/kakushicommand.webp",
       "charts": {
         "minimal": "kakushicommand0",
         "evolved": "kakushicommand1",
         "ultimate": "kakushicommand2",
         "forbidden": "kakushicommand3"
+      }
+    },
+    {
+      "songId": "90",
+      "title": "Graces of Heaven",
+      "artist": "aran",
+      "cover": null,
+      "charts": {
+        "minimal": "gracesofheaven0",
+        "evolved": "gracesofheaven1",
+        "ultimate": "gracesofheaven2",
+        "forbidden": "gracesofheaven3"
+      }
+    },
+    {
+      "songId": "91",
+      "title": "Hercules",
+      "artist": "Gram",
+      "cover": null,
+      "charts": {
+        "minimal": "hercules0",
+        "evolved": "hercules1",
+        "ultimate": "hercules2",
+        "forbidden": "hercules3"
+      }
+    },
+    {
+      "songId": "92",
+      "title": "See the Lights!",
+      "artist": "polysha feat. しろさきあや",
+      "cover": null,
+      "charts": {
+        "minimal": "seethelights0",
+        "evolved": "seethelights1",
+        "ultimate": "seethelights2",
+        "forbidden": "seethelights3"
+      }
+    },
+    {
+      "songId": "93",
+      "title": "Twisted Drop Party",
+      "artist": "t+pazolite & Getty",
+      "cover": null,
+      "charts": {
+        "minimal": "twisteddropparty0",
+        "evolved": "twisteddropparty1",
+        "ultimate": "twisteddropparty2",
+        "forbidden": "twisteddropparty3"
+      }
+    },
+    {
+      "songId": "94",
+      "title": "Hope Rewrites",
+      "artist": "Kobaryo",
+      "cover": null,
+      "charts": {
+        "minimal": "hoperewrites0",
+        "evolved": "hoperewrites1",
+        "ultimate": "hoperewrites2",
+        "forbidden": "hoperewrites3"
+      }
+    },
+    {
+      "songId": "95",
+      "title": "Wind Again",
+      "artist": "Srav3R",
+      "cover": null,
+      "charts": {
+        "minimal": "windagain0",
+        "evolved": "windagain1",
+        "ultimate": "windagain2",
+        "forbidden": "windagain3"
+      }
+    },
+    {
+      "songId": "96",
+      "title": "Reverie For The Another Sphere",
+      "artist": "Taishi",
+      "cover": null,
+      "charts": {
+        "minimal": "anothersphere0",
+        "evolved": "anothersphere1",
+        "ultimate": "anothersphere2",
+        "forbidden": "anothersphere3"
+      }
+    },
+    {
+      "songId": "97",
+      "title": "Elysium",
+      "artist": "Ashrount",
+      "cover": null,
+      "charts": {
+        "minimal": "elysium0",
+        "evolved": "elysium1",
+        "ultimate": "elysium2",
+        "forbidden": "elysium3"
       }
     }
   ]

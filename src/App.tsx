@@ -84,7 +84,14 @@ function App() {
   }, [source, anxiaoliRemote]);
 
   const result = useMemo(
-    () => calculate(save.bestPlays, source, activeConstants, songs),
+    () =>
+      calculate(
+        save.bestPlays,
+        source,
+        activeConstants,
+        songs,
+        source === 'anxiaoli' ? bundledConstantsBySource.official : undefined,
+      ),
     [save, source, activeConstants],
   );
 
@@ -486,9 +493,9 @@ function App() {
             <label className="select-wrap">
               <SlidersHorizontal size={15} />
               <select value={source} onChange={(e) => setConst(e.target.value as ConstantSource)}>
-                <option value="menglei">萌泪酱 v6</option>
-                <option value="anxiaoli">安小璃</option>
-                <option value="official">官方等级</option>
+                <option value="menglei">萌泪酱 v6（含 1.5.0b 粗估）</option>
+                <option value="anxiaoli">安小璃（缺项回退官方等级）</option>
+                <option value="official">官方等级（1.5.0b）</option>
               </select>
             </label>
           </div>
@@ -641,7 +648,7 @@ function App() {
 
         <footer>
           <span>
-            IN FALSUS WEB B50 <i>v0.3.0</i>
+            IN FALSUS WEB B50 <i>v0.4.0 · 1.5.0b</i>
           </span>
           <span>All calculations run client-side · No account · No upload</span>
         </footer>
